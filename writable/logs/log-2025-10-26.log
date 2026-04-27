@@ -1,0 +1,74 @@
+CRITICAL - 2025-10-26 19:25:08 --> ErrorException: Undefined variable $initial_stats
+[Method: GET, Route: peta]
+in APPPATH/Views/peta/index.php on line 256.
+ 1 APPPATH/Views/peta/index.php(256): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-update/app/Views/peta/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/PetaController.php(23): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PetaController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-update/public/index.php')
+CRITICAL - 2025-10-26 19:39:23 --> ErrorException: Undefined variable $crime_types
+[Method: GET, Route: peta]
+in APPPATH/Views/peta/index.php on line 203.
+ 1 APPPATH/Views/peta/index.php(203): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-update/app/Views/peta/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/PetaController.php(11): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PetaController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-update/public/index.php')
+CRITICAL - 2025-10-26 19:57:13 --> ErrorException: Undefined variable $geoData
+[Method: GET, Route: peta/getStatistics]
+in APPPATH/Controllers/PetaController.php on line 326.
+ 1 APPPATH/Controllers/PetaController.php(326): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PetaController->getStatistics()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-update/public/index.php')
+CRITICAL - 2025-10-26 19:57:15 --> ErrorException: Undefined variable $geoData
+[Method: GET, Route: peta/getStatistics]
+in APPPATH/Controllers/PetaController.php on line 326.
+ 1 APPPATH/Controllers/PetaController.php(326): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PetaController->getStatistics()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-update/public/index.php')
+CRITICAL - 2025-10-26 19:57:18 --> ErrorException: Undefined variable $geoData
+[Method: GET, Route: peta/getStatistics]
+in APPPATH/Controllers/PetaController.php on line 326.
+ 1 APPPATH/Controllers/PetaController.php(326): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PetaController->getStatistics()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-update/public/index.php')
+CRITICAL - 2025-10-26 19:57:20 --> ErrorException: Undefined variable $geoData
+[Method: GET, Route: peta/getStatistics]
+in APPPATH/Controllers/PetaController.php on line 326.
+ 1 APPPATH/Controllers/PetaController.php(326): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PetaController->getStatistics()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-update/public/index.php')

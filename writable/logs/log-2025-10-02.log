@@ -1,0 +1,82 @@
+INFO - 2025-10-02 03:26:39 --> Chart data requested: line
+INFO - 2025-10-02 03:26:46 --> Chart data requested: pie
+INFO - 2025-10-02 03:26:47 --> Chart data requested: bar
+INFO - 2025-10-02 03:27:09 --> Chart data requested: line
+INFO - 2025-10-02 03:27:13 --> Chart data requested: bar
+INFO - 2025-10-02 03:27:15 --> Chart data requested: line
+INFO - 2025-10-02 03:27:20 --> Chart data requested: bar
+INFO - 2025-10-02 03:27:22 --> Chart data requested: pie
+INFO - 2025-10-02 03:27:23 --> Chart data requested: bar
+INFO - 2025-10-02 03:29:49 --> Chart data requested: line
+CRITICAL - 2025-10-02 03:29:52 --> TypeError: Illegal offset type
+[Method: GET, Route: statistik/getChartData]
+in APPPATH\Controllers\StatistikController.php on line 293.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StatistikController->getChartData()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatistikController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gis-website\\public\\index.php')
+INFO - 2025-10-02 03:30:07 --> Chart data requested: line
+INFO - 2025-10-02 03:30:08 --> Chart data requested: bar
+INFO - 2025-10-02 03:30:41 --> Chart data requested: line
+INFO - 2025-10-02 03:30:45 --> Chart data requested: bar
+INFO - 2025-10-02 03:30:46 --> Chart data requested: line
+INFO - 2025-10-02 03:30:52 --> Chart data requested: bar
+INFO - 2025-10-02 03:31:03 --> Chart data requested: pie
+INFO - 2025-10-02 03:31:06 --> Chart data requested: bar
+INFO - 2025-10-02 03:42:17 --> Chart data requested: line
+INFO - 2025-10-02 03:42:20 --> Chart data requested: bar
+INFO - 2025-10-02 03:42:22 --> Chart data requested: pie
+INFO - 2025-10-02 03:42:49 --> Chart data requested: bar
+INFO - 2025-10-02 04:00:48 --> Chart data requested: line
+INFO - 2025-10-02 04:00:50 --> Chart data requested: bar
+INFO - 2025-10-02 04:04:08 --> Chart data requested: line
+INFO - 2025-10-02 04:04:13 --> Chart data requested: bar
+INFO - 2025-10-02 04:06:53 --> Chart data requested: pie
+INFO - 2025-10-02 04:06:54 --> Chart data requested: bar
+INFO - 2025-10-02 04:06:55 --> Chart data requested: line
+INFO - 2025-10-02 04:06:58 --> Chart data requested: bar
+INFO - 2025-10-02 04:06:59 --> Chart data requested: line
+INFO - 2025-10-02 04:07:00 --> Chart data requested: bar
+INFO - 2025-10-02 04:07:01 --> Chart data requested: line
+INFO - 2025-10-02 04:08:36 --> Chart data requested: line
+INFO - 2025-10-02 04:08:40 --> Chart data requested: bar
+INFO - 2025-10-02 04:08:40 --> Chart data requested: pie
+INFO - 2025-10-02 04:08:42 --> Chart data requested: line
+INFO - 2025-10-02 04:08:52 --> Chart data requested: line
+INFO - 2025-10-02 04:09:52 --> Chart data requested: bar
+INFO - 2025-10-02 05:10:43 --> Chart data requested: pie
+INFO - 2025-10-02 05:10:46 --> Chart data requested: pie
+INFO - 2025-10-02 05:10:47 --> Chart data requested: bar
+INFO - 2025-10-02 05:10:47 --> Chart data requested: pie
+INFO - 2025-10-02 05:10:49 --> Chart data requested: bar
+INFO - 2025-10-02 05:10:50 --> Chart data requested: line
+INFO - 2025-10-02 05:10:50 --> Chart data requested: bar
+INFO - 2025-10-02 05:10:51 --> Chart data requested: pie
+INFO - 2025-10-02 05:13:02 --> Chart data requested: line
+INFO - 2025-10-02 05:13:03 --> Chart data requested: pie
+INFO - 2025-10-02 05:13:31 --> Chart data requested: line
+INFO - 2025-10-02 05:13:34 --> Chart data requested: pie
+INFO - 2025-10-02 05:28:59 --> Chart data requested: line
+INFO - 2025-10-02 05:29:00 --> Chart data requested: pie
+INFO - 2025-10-02 05:29:17 --> Chart data requested: bar
+INFO - 2025-10-02 05:29:18 --> Chart data requested: line
+INFO - 2025-10-02 05:29:20 --> Chart data requested: pie
+INFO - 2025-10-02 05:29:22 --> Chart data requested: bar
+INFO - 2025-10-02 05:29:23 --> Chart data requested: line
+INFO - 2025-10-02 05:29:24 --> Chart data requested: pie
+INFO - 2025-10-02 05:29:33 --> Chart data requested: bar
+INFO - 2025-10-02 05:29:34 --> Chart data requested: bar
+INFO - 2025-10-02 05:29:35 --> Chart data requested: bar
+INFO - 2025-10-02 05:29:35 --> Chart data requested: pie
+INFO - 2025-10-02 05:29:36 --> Chart data requested: line
+INFO - 2025-10-02 05:29:37 --> Chart data requested: bar
+INFO - 2025-10-02 05:29:39 --> Chart data requested: pie
+INFO - 2025-10-02 05:29:53 --> Chart data requested: bar
+INFO - 2025-10-02 05:29:58 --> Chart data requested: line
+INFO - 2025-10-02 05:29:59 --> Chart data requested: pie
+INFO - 2025-10-02 05:30:00 --> Chart data requested: bar
+INFO - 2025-10-02 05:30:04 --> Chart data requested: line
+INFO - 2025-10-02 05:30:05 --> Chart data requested: bar

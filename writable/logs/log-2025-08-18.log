@@ -1,0 +1,223 @@
+CRITICAL - 2025-08-18 16:38:43 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:38:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:38:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:38:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:38:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:38:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:38:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:39:10 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:39:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:39:18 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:41:05 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+CRITICAL - 2025-08-18 16:46:54 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "partials/topbar.php"
+[Method: GET, Route: /]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/View/View.php(475): CodeIgniter\View\View->render()
+ 3 APPPATH/Views/layouts/main.php(34): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH/View/View.php(226): include('/home/hisoka/DATA/Joki/website/gis-website/app/Views/layouts/main.php')
+ 5 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render()
+ 7 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 8 APPPATH/Controllers/Dashboard.php(12): view()
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/hisoka/DATA/Joki/website/gis-website/public/index.php')
+INFO - 2025-08-18 17:43:13 --> Chart data requested: line
+INFO - 2025-08-18 17:43:16 --> Chart data requested: bar
+INFO - 2025-08-18 17:43:17 --> Chart data requested: pie
+INFO - 2025-08-18 17:43:18 --> Chart data requested: bar
+INFO - 2025-08-18 17:43:19 --> Chart data requested: line
+INFO - 2025-08-18 17:43:23 --> Chart data requested: line
+INFO - 2025-08-18 18:02:21 --> Chart data requested: line

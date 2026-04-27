@@ -1,0 +1,342 @@
+CRITICAL - 2026-04-26 05:39:06 --> ParseError: syntax error, unexpected variable "$allOption", expecting "function" or "const"
+[Method: GET, Route: peta]
+in APPPATH\Controllers\PetaController.php on line 401.
+ 1 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\vendor\\composer/../../app/Controllers/PetaController.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Controllers\\PetaController')
+ 3 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\PetaController', true)
+ 4 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 05:40:02 --> Error: Call to undefined method App\Controllers\PetaController::getKecamatanList()
+[Method: GET, Route: peta]
+in APPPATH\Controllers\PetaController.php on line 27.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 06:21:56 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 06:23:26 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 488.
+ 1 APPPATH\Controllers\PetaController.php(488): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 06:24:52 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 488.
+ 1 APPPATH\Controllers\PetaController.php(488): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 06:24:59 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 488.
+ 1 APPPATH\Controllers\PetaController.php(488): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 06:27:10 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 08:34:33 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 454.
+ 1 APPPATH\Controllers\PetaController.php(454): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 08:34:51 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 454.
+ 1 APPPATH\Controllers\PetaController.php(454): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 14:41:33 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "{z}"
+[Method: GET, Route: assets/Raster/Orthomosaic/%7Bz%7D/%7Bx%7D/%7By%7D.png]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('assets/Raster/Orthomosaic/{z}/{x}/{y}.png')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('assets/Raster/Orthomosaic/{z}/{x}/{y}.png')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-26 16:06:53 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:10:32 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:12:27 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:15:57 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:15:57 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahBounds]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(58): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahBounds()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:25:46 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:41:55 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:44:47 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:45:33 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 16:50:31 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:00:46 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:03:26 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:11:11 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:11:37 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:12:07 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:13:27 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:14:17 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 17:14:59 --> ValueError: min(): Argument #1 ($value) must contain at least one element
+[Method: GET, Route: peta/getWilayahData]
+in APPPATH\Controllers\PetaController.php on line 515.
+ 1 APPPATH\Controllers\PetaController.php(515): min([])
+ 2 APPPATH\Controllers\PetaController.php(155): App\Controllers\PetaController->calculateBoundsPolygon([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->getWilayahData()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')
+CRITICAL - 2026-04-26 18:58:09 --> Error: Call to undefined method App\Controllers\PetaController::getKecamatanList()
+[Method: GET, Route: peta]
+in APPPATH\Controllers\PetaController.php on line 27.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PetaController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PetaController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\WebGIS_SentulBogor\\public\\index.php')

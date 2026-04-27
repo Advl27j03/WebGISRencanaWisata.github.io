@@ -1,0 +1,434 @@
+// File: public/js/peta-filter.js
+
+let map;
+let markersLayer;
+let wilayahLayer;
+let heatmapLayer;
+let currentCrimeType = 'all';
+let currentWilayah = 'all';
+
+// Inisialisasi peta
+function initMap() {
+    // Inisialisasi map dengan center Kabupaten Bandung
+    map = L.map('mapid').setView([-6.9175, 107.6191], 11);
+    
+    // Base layer
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '© OpenStreetMap contributors',
+        maxZoom: 18
+    }).addTo(map);
+    
+    // Layer groups
+    markersLayer = L.layerGroup().addTo(map);
+    wilayahLayer = L.layerGroup().addTo(map);
+    
+    // Load initial data
+    loadWilayahData('all');
+    loadCrimeData('all', 'all');
+    
+    // Setup event listeners
+    setupFilters();
+}
+
+// Setup filter event listeners
+function setupFilters() {
+    // Filter jenis crime
+    document.getElementById('crime-type-filter').addEventListener('change', function() {
+        currentCrimeType = this.value;
+        loadCrimeData(currentCrimeType, currentWilayah);
+        updateStatistics();
+    });
+    
+    // Filter wilayah
+    document.getElementById('wilayah-filter').addEventListener('change', function() {
+        currentWilayah = this.value;
+        loadWilayahData(currentWilayah);
+        loadCrimeData(currentCrimeType, currentWilayah);
+        updateStatistics();
+    });
+    
+    // Toggle heatmap
+    document.getElementById('toggle-heatmap').addEventListener('change', function() {
+        if (this.checked) {
+            loadHeatmapData(currentCrimeType, currentWilayah);
+        } else {
+            if (heatmapLayer) {
+                map.removeLayer(heatmapLayer);
+            }
+        }
+    });
+}
+
+// Load crime data dengan filter
+function loadCrimeData(crimeType, wilayah) {
+    // Clear existing markers
+    markersLayer.clearLayers();
+    
+    // Show loading
+    showLoading();
+    
+    // Fetch data dari server
+    fetch(`/peta/getMapData?type=${crimeType}&wilayah=${wilayah}`)
+        .then(response => response.json())
+        .then(result => {
+            hideLoading();
+            
+            if (!result.success) {
+                showError(result.message);
+                return;
+            }
+            
+            const geoData = result.data;
+            const bounds = result.bounds;
+            
+            // Definisi warna berdasarkan jenis crime (gunakan marker default)
+            const crimeColors = {
+                'Pencurian': '#FF6B6B',      // Merah muda
+                'Perampokan': '#DC3545',     // Merah
+                'Penipuan': '#FFC107',       // Kuning
+                'Narkoba': '#6C757D',        // Abu-abu
+                'Penganiayaan': '#FF8C00',   // Orange
+                'Pembunuhan': '#8B0000',     // Merah tua
+                'Perjudian': '#9370DB',      // Ungu
+                'default': '#0066CC'         // Biru
+            };
+            
+            // Fungsi untuk membuat custom marker dengan warna
+            const createColoredIcon = (color) => {
+                return L.divIcon({
+                    className: 'custom-marker',
+                    html: `<div style="background-color: ${color}; width: 25px; height: 25px; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 5px rgba(0,0,0,0.5);"></div>`,
+                    iconSize: [25, 25],
+                    iconAnchor: [12, 12],
+                    popupAnchor: [0, -12]
+                });
+            };
+            
+            // Tambahkan markers
+            geoData.features.forEach(feature => {
+                const props = feature.properties;
+                const coords = feature.geometry.coordinates;
+                
+                // Pilih warna berdasarkan jenis crime
+                const color = crimeColors[props.type] || crimeColors['default'];
+                const icon = createColoredIcon(color);
+                
+                // Buat marker
+                const marker = L.marker([coords[1], coords[0]], { icon: icon });
+                
+                // Buat popup content
+                const popupContent = `
+                    <div class="crime-popup">
+                        <h4>${props.name}</h4>
+                        <table class="popup-table">
+                            <tr>
+                                <td><strong>Jenis:</strong></td>
+                                <td><span class="badge badge-${props.severity}">${props.type}</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lokasi:</strong></td>
+                                <td>${props.location}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kecamatan:</strong></td>
+                                <td>${props.kecamatan || '-'}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tanggal:</strong></td>
+                                <td>${formatDate(props.date)}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Jumlah Kasus:</strong></td>
+                                <td>${props.count}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tingkat:</strong></td>
+                                <td>${getSeverityText(props.severity)}</td>
+                            </tr>
+                        </table>
+                        ${props.description ? `<p class="description">${props.description}</p>` : ''}
+                    </div>
+                `;
+                
+                marker.bindPopup(popupContent);
+                marker.addTo(markersLayer);
+            });
+            
+            // Auto zoom ke bounds
+            if (geoData.features.length > 0) {
+                const leafletBounds = L.latLngBounds(
+                    [bounds.minLat, bounds.minLng],
+                    [bounds.maxLat, bounds.maxLng]
+                );
+                map.fitBounds(leafletBounds, { padding: [50, 50] });
+            }
+            
+            // Update info panel
+            updateInfoPanel(result.total, crimeType, wilayah);
+            
+        })
+        .catch(error => {
+            hideLoading();
+            showError('Gagal memuat data: ' + error.message);
+        });
+}
+
+// Load wilayah data (polygon)
+function loadWilayahData(wilayah) {
+    // Clear existing layers
+    wilayahLayer.clearLayers();
+    
+    fetch(`/peta/getWilayahData?wilayah=${wilayah}`)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(result => {
+            if (!result || !result.success) {
+                console.error('Invalid response:', result);
+                return;
+            }
+            
+            const geoData = result.data;
+            const bounds = result.bounds;
+            
+            // Style untuk polygon
+            const style = {
+                fillColor: '#3388ff',
+                weight: 2,
+                opacity: 1,
+                color: '#0066cc',
+                fillOpacity: 0.2
+            };
+            
+            // Tambahkan polygon ke peta
+            L.geoJSON(geoData, {
+                style: function(feature) {
+                    return {
+                        fillColor: feature.properties.color || '#3388ff',
+                        weight: 2,
+                        opacity: 1,
+                        color: '#0066cc',
+                        fillOpacity: 0.2
+                    };
+                },
+                onEachFeature: function(feature, layer) {
+                    const props = feature.properties;
+                    
+                    // Popup untuk wilayah
+                    const popupContent = `
+                        <div class="wilayah-popup">
+                            <h4>${props.name}</h4>
+                            <table class="popup-table">
+                                <tr>
+                                    <td><strong>Kecamatan:</strong></td>
+                                    <td>${props.kecamatan}</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Kabupaten:</strong></td>
+                                    <td>${props.kabupaten}</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Luas:</strong></td>
+                                    <td>${props.luas} km²</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Populasi:</strong></td>
+                                    <td>${formatNumber(props.populasi)}</td>
+                                </tr>
+                            </table>
+                        </div>
+                    `;
+                    
+                    layer.bindPopup(popupContent);
+                    
+                    // Highlight on hover
+                    layer.on('mouseover', function() {
+                        this.setStyle({
+                            fillOpacity: 0.4,
+                            weight: 3
+                        });
+                    });
+                    
+                    layer.on('mouseout', function() {
+                        this.setStyle({
+                            fillOpacity: 0.2,
+                            weight: 2
+                        });
+                    });
+                }
+            }).addTo(wilayahLayer);
+            
+            // Auto zoom jika bukan 'all'
+            if (wilayah !== 'all' && geoData.features.length > 0) {
+                const leafletBounds = L.latLngBounds(
+                    [bounds.minLat, bounds.minLng],
+                    [bounds.maxLat, bounds.maxLng]
+                );
+                map.fitBounds(leafletBounds, { padding: [50, 50] });
+            }
+        })
+        .catch(error => {
+            console.error('Gagal memuat data wilayah:', error);
+        });
+}
+
+// Load heatmap data
+function loadHeatmapData(crimeType, wilayah) {
+    fetch(`/peta/getHeatmapData?type=${crimeType}&wilayah=${wilayah}`)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(result => {
+            if (!result || !result.success) {
+                console.error('Invalid heatmap response:', result);
+                return;
+            }
+            
+            // Remove existing heatmap
+            if (heatmapLayer) {
+                map.removeLayer(heatmapLayer);
+            }
+            
+            // Format data untuk Leaflet.heat
+            const heatData = result.data.map(point => {
+                return [point.lat, point.lng, point.intensity];
+            });
+            
+            // Buat heatmap layer
+            heatmapLayer = L.heatLayer(heatData, {
+                radius: 25,
+                blur: 15,
+                maxZoom: 17,
+                max: 1.0,
+                gradient: {
+                    0.0: 'blue',
+                    0.5: 'yellow',
+                    1.0: 'red'
+                }
+            }).addTo(map);
+        })
+        .catch(error => {
+            console.error('Gagal memuat heatmap:', error);
+        });
+}
+
+// Update statistics panel
+function updateStatistics() {
+    fetch(`/peta/getStatistics?type=${currentCrimeType}&wilayah=${currentWilayah}`)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(result => {
+            if (!result || !result.success) {
+                console.error('Invalid statistics response:', result);
+                return;
+            }
+            
+            const stats = result.data;
+            
+            // Update total
+            document.getElementById('total-incidents').textContent = stats.total_incidents;
+            
+            // Update chart by type
+            updateTypeChart(stats.by_type);
+            
+            // Update chart by location
+            updateLocationChart(stats.by_location);
+            
+            // Update severity stats
+            document.getElementById('high-severity').textContent = stats.by_severity.high;
+            document.getElementById('medium-severity').textContent = stats.by_severity.medium;
+            document.getElementById('low-severity').textContent = stats.by_severity.low;
+        })
+        .catch(error => {
+            console.error('Gagal memuat statistik:', error);
+        });
+}
+
+// Helper functions
+function formatDate(dateString) {
+    const date = new Date(dateString);
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    return date.toLocaleDateString('id-ID', options);
+}
+
+function formatNumber(num) {
+    return new Intl.NumberFormat('id-ID').format(num);
+}
+
+function getSeverityText(severity) {
+    const severityMap = {
+        'high': 'Tinggi',
+        'medium': 'Sedang',
+        'low': 'Rendah'
+    };
+    return severityMap[severity] || severity;
+}
+
+function updateInfoPanel(total, crimeType, wilayah) {
+    const crimeText = crimeType === 'all' ? 'Semua Jenis' : crimeType;
+    const wilayahText = wilayah === 'all' ? 'Semua Wilayah' : wilayah;
+    
+    document.getElementById('filter-info').innerHTML = `
+        Menampilkan <strong>${total}</strong> data ${crimeText} di ${wilayahText}
+    `;
+}
+
+function updateTypeChart(typeData) {
+    // Update display untuk crime type statistics
+    // Bisa dikembangkan dengan Chart.js nanti
+    console.log('Crime by type:', typeData);
+    
+    // Simple display update (bisa diganti dengan chart library)
+    const typeContainer = document.getElementById('type-stats');
+    if (typeContainer) {
+        let html = '<h6>By Crime Type:</h6><ul class="list-unstyled">';
+        for (const [type, count] of Object.entries(typeData)) {
+            html += `<li>${type}: <strong>${count}</strong></li>`;
+        }
+        html += '</ul>';
+        typeContainer.innerHTML = html;
+    }
+}
+
+function updateLocationChart(locationData) {
+    // Update display untuk location statistics
+    console.log('Crime by location:', locationData);
+    
+    // Simple display update (bisa diganti dengan chart library)
+    const locationContainer = document.getElementById('location-stats');
+    if (locationContainer) {
+        let html = '<h6>By Location:</h6><ul class="list-unstyled">';
+        for (const [location, count] of Object.entries(locationData)) {
+            html += `<li>${location}: <strong>${count}</strong></li>`;
+        }
+        html += '</ul>';
+        locationContainer.innerHTML = html;
+    }
+}
+
+function showLoading() {
+    document.getElementById('loading-overlay').style.display = 'flex';
+}
+
+function hideLoading() {
+    document.getElementById('loading-overlay').style.display = 'none';
+}
+
+function showError(message) {
+    alert('Error: ' + message);
+}
+
+// Initialize ketika DOM ready
+document.addEventListener('DOMContentLoaded', function() {
+    initMap();
+});

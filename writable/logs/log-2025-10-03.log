@@ -1,0 +1,103 @@
+INFO - 2025-10-03 03:47:20 --> Chart data requested: line
+INFO - 2025-10-03 03:47:26 --> Chart data requested: bar
+INFO - 2025-10-03 03:47:27 --> Chart data requested: pie
+INFO - 2025-10-03 03:47:28 --> Chart data requested: bar
+INFO - 2025-10-03 03:47:29 --> Chart data requested: line
+INFO - 2025-10-03 03:47:30 --> Chart data requested: bar
+INFO - 2025-10-03 03:47:31 --> Chart data requested: pie
+INFO - 2025-10-03 03:47:32 --> Chart data requested: line
+INFO - 2025-10-03 03:47:33 --> Chart data requested: bar
+INFO - 2025-10-03 03:47:36 --> Chart data requested: line
+INFO - 2025-10-03 03:47:47 --> Chart data requested: bar
+INFO - 2025-10-03 03:47:48 --> Chart data requested: pie
+INFO - 2025-10-03 03:47:58 --> Chart data requested: bar
+INFO - 2025-10-03 03:47:59 --> Chart data requested: line
+INFO - 2025-10-03 03:50:04 --> Chart data requested: bar
+INFO - 2025-10-03 03:50:04 --> Chart data requested: pie
+INFO - 2025-10-03 03:50:06 --> Chart data requested: line
+INFO - 2025-10-03 03:50:43 --> Chart data requested: bar
+INFO - 2025-10-03 03:50:55 --> Chart data requested: line
+INFO - 2025-10-03 03:50:57 --> Chart data requested: pie
+INFO - 2025-10-03 03:52:10 --> Chart data requested: bar
+INFO - 2025-10-03 03:52:11 --> Chart data requested: line
+INFO - 2025-10-03 03:54:16 --> Chart data requested: bar
+INFO - 2025-10-03 03:54:17 --> Chart data requested: line
+INFO - 2025-10-03 03:54:24 --> Chart data requested: bar
+INFO - 2025-10-03 03:54:25 --> Chart data requested: pie
+INFO - 2025-10-03 03:54:54 --> Chart data requested: bar
+INFO - 2025-10-03 03:55:08 --> Chart data requested: line
+INFO - 2025-10-03 03:55:25 --> Chart data requested: line
+INFO - 2025-10-03 03:55:27 --> Chart data requested: bar
+INFO - 2025-10-03 03:57:23 --> Chart data requested: line
+INFO - 2025-10-03 03:58:06 --> Chart data requested: bar
+INFO - 2025-10-03 03:58:07 --> Chart data requested: pie
+INFO - 2025-10-03 03:58:10 --> Chart data requested: line
+INFO - 2025-10-03 03:58:44 --> Chart data requested: line
+INFO - 2025-10-03 03:58:48 --> Chart data requested: bar
+INFO - 2025-10-03 03:58:50 --> Chart data requested: pie
+INFO - 2025-10-03 03:58:52 --> Chart data requested: bar
+INFO - 2025-10-03 03:58:53 --> Chart data requested: pie
+INFO - 2025-10-03 03:58:55 --> Chart data requested: bar
+INFO - 2025-10-03 03:58:55 --> Chart data requested: line
+INFO - 2025-10-03 03:58:56 --> Chart data requested: bar
+INFO - 2025-10-03 03:59:04 --> Chart data requested: pie
+INFO - 2025-10-03 03:59:06 --> Chart data requested: bar
+INFO - 2025-10-03 03:59:08 --> Chart data requested: pie
+INFO - 2025-10-03 03:59:54 --> Chart data requested: bar
+INFO - 2025-10-03 03:59:57 --> Chart data requested: pie
+INFO - 2025-10-03 04:00:47 --> Chart data requested: bar
+INFO - 2025-10-03 04:00:48 --> Chart data requested: pie
+CRITICAL - 2025-10-03 04:05:06 --> ParseError: syntax error, unexpected token "=>", expecting "]"
+[Method: GET, Route: statistik/chart]
+in APPPATH\Controllers\StatistikController.php on line 271.
+ 1 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs\\gis-website\\vendor\\composer/../../app/Controllers/StatistikController.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Controllers\\StatistikController')
+ 3 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\StatistikController', true)
+ 4 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gis-website\\public\\index.php')
+INFO - 2025-10-03 04:05:45 --> Chart data requested: line
+INFO - 2025-10-03 04:05:47 --> Chart data requested: bar
+INFO - 2025-10-03 04:06:55 --> Chart data requested: line
+INFO - 2025-10-03 04:06:56 --> Chart data requested: bar
+INFO - 2025-10-03 04:06:56 --> Chart data requested: pie
+INFO - 2025-10-03 04:07:01 --> Chart data requested: bar
+INFO - 2025-10-03 04:07:04 --> Chart data requested: pie
+INFO - 2025-10-03 04:07:07 --> Chart data requested: bar
+INFO - 2025-10-03 04:07:09 --> Chart data requested: pie
+INFO - 2025-10-03 04:07:39 --> Chart data requested: line
+INFO - 2025-10-03 04:07:40 --> Chart data requested: pie
+INFO - 2025-10-03 04:07:41 --> Chart data requested: bar
+INFO - 2025-10-03 04:07:43 --> Chart data requested: pie
+INFO - 2025-10-03 04:09:33 --> Chart data requested: line
+INFO - 2025-10-03 04:09:34 --> Chart data requested: pie
+INFO - 2025-10-03 04:16:03 --> Chart data requested: bar
+INFO - 2025-10-03 04:16:05 --> Chart data requested: pie
+INFO - 2025-10-03 04:16:07 --> Chart data requested: bar
+INFO - 2025-10-03 04:16:08 --> Chart data requested: line
+INFO - 2025-10-03 04:16:10 --> Chart data requested: bar
+INFO - 2025-10-03 04:16:12 --> Chart data requested: pie
+INFO - 2025-10-03 04:16:14 --> Chart data requested: line
+INFO - 2025-10-03 04:16:17 --> Chart data requested: bar
+INFO - 2025-10-03 04:16:19 --> Chart data requested: pie
+INFO - 2025-10-03 04:16:22 --> Chart data requested: line
+INFO - 2025-10-03 04:16:24 --> Chart data requested: bar
+INFO - 2025-10-03 04:16:28 --> Chart data requested: pie
+INFO - 2025-10-03 04:16:29 --> Chart data requested: bar
+INFO - 2025-10-03 04:16:30 --> Chart data requested: line
+INFO - 2025-10-03 04:36:14 --> Chart data requested: line
+CRITICAL - 2025-10-03 05:24:33 --> ParseError: syntax error, unexpected token "=", expecting variable
+[Method: GET, Route: peta]
+in APPPATH\Controllers\PetaController.php on line 6.
+ 1 VENDORPATH\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs\\gis-website\\vendor\\composer/../../app/Controllers/PetaController.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Controllers\\PetaController')
+ 3 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\PetaController', true)
+ 4 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gis-website\\public\\index.php')
